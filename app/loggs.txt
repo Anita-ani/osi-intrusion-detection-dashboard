@@ -1,0 +1,106 @@
+
+    {
+        "timestamp": "2025-04-18 19:05:49",
+        "level": "ERROR",
+        "message": "Service stopped",
+        "source_ip": "192.168.1.40",
+        "user": "user9"
+    },
+    {
+        "timestamp": "2025-04-18 19:05:49",
+        "level": "ERROR",
+        "message": "Connection timeout",
+        "source_ip": "192.168.1.223",
+        "user": "user10"
+    },
+    {
+        "timestamp": "2025-04-18 19:05:49",
+        "level": "DEBUG",
+        "message": "Connection timeout",
+        "source_ip": "192.168.1.49",
+        "user": "user5"
+    },
+    {
+        "timestamp": "2025-04-18 19:05:49",
+        "level": "INFO",
+        "message": "Disk space running low",
+        "source_ip": "192.168.1.116",
+        "user": "user1"
+    },
+    {
+        "timestamp": "2025-04-18 19:05:49",
+        "level": "DEBUG",
+        "message": "Database connection established",
+        "source_ip": "192.168.1.87",
+        "user": "user7"
+    },
+    {
+        "timestamp": "2025-04-18 19:05:49",
+        "level": "ERROR",
+        "message": "User login successful",
+        "source_ip": "192.168.1.214",
+        "user": "user3"
+    },
+    {
+        "timestamp": "2025-04-18 19:05:49",
+        "level": "DEBUG",
+        "message": "Database connection established",
+        "source_ip": "192.168.1.237",
+        "user": "user4"
+    },
+    {
+        "timestamp": "2025-04-18 19:05:49",
+        "level": "INFO",
+        "message": "Disk space running low",
+        "source_ip": "192.168.1.245",
+        "user": "user5"
+    },
+    {
+        "timestamp": "2025-04-18 19:05:49",
+        "level": "WARNING",
+        "message": "Service stopped",
+        "source_ip": "192.168.1.125",
+        "user": "user9"
+    },
+    {
+        "timestamp": "2025-04-18 19:05:49",
+        "level": "WARNING",
+        "message": "Service stopped",
+        "source_ip": "192.168.1.97",
+        "user": "user4"
+    },
+    {
+        "timestamp": "2025-04-18 19:05:49",
+        "level": "DEBUG",
+        "message": "File uploaded",
+        "source_ip": "192.168.1.17",
+        "user": "user2"
+    },
+    {
+        "timestamp": "2025-04-18 19:05:49",
+        "level": "DEBUG",
+        "message": "Service stopped",
+        "source_ip": "192.168.1.16",
+        "user": "user5"
+    },
+    {
+        "timestamp": "2025-04-18 19:05:49",
+        "level": "WARNING",
+        "message": "User login successful",
+        "source_ip": "192.168.1.217",
+        "user": "user9"
+    },
+    {
+        "timestamp": "2025-04-18 19:05:49",
+        "level": "ERROR",
+        "message": "Connection timeout",
+        "source_ip": "192.168.1.237",
+        "user": "user4"
+    },
+    {
+        "timestamp": "2025-04-18 19:05:49",
+        "level": "INFO",
+        "message": "Unauthorized access attempt",
+        "source_ip": "192.168.1.201",
+        "user": "user1"
+    },
