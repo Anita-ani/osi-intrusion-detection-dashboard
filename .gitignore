@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+
+
+venv/
+.env/
+*.env
+
+
+.vscode/
+.idea/
+
+
+.DS_Store
+Thumbs.db
+
+
+config.py

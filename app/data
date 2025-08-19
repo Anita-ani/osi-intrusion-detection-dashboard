@@ -1,4 +1,0 @@
-timestamp,source_ip,destination_ip,description
-2025-04-17,192.168.1.10,192.168.1.1,SQL Injection attempt
-2025-04-17,10.0.0.5,10.0.0.1,ARP Spoofing detected
-2025-04-17,172.16.0.2,172.16.0.10,TCP SYN Flood attack

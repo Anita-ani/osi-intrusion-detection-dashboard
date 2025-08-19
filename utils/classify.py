@@ -1,15 +1,12 @@
 import logging
 
-# Logger setup
 logger = logging.getLogger(__name__)
 logger.setLevel(logging.INFO)
 
-# Console handler (optional: add FileHandler if needed)
 handler = logging.StreamHandler()
 formatter = logging.Formatter('%(asctime)s - %(levelname)s - %(message)s')
 handler.setFormatter(formatter)
 logger.addHandler(handler)
-
 
 def classify_osi_layer(description: str) -> str:
     description_lower = description.lower()

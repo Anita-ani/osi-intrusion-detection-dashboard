@@ -3,7 +3,7 @@ from sqlalchemy.orm import Session
 from sqlalchemy import func
 from typing import Optional
 from app.database import SessionLocal, LogEntry
-from app.utils import classify_osi_layer
+from utils.classify import classify_osi_layer
 import csv
 import io
 from datetime import datetime
